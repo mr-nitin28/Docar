@@ -1,0 +1,47 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+auth.json
+
+# Build & runtime outputs
+/public/build/
+/public/hot
+/public/storage
+/storage/pail
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Database dumps & local SQLite
+*.sql
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+
+# Testing caches
+/.phpunit.cache/
+.phpunit.result.cache
+
+# Local dev environments & IDEs
+Homestead.json
+Homestead.yaml
+/.fleet/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
